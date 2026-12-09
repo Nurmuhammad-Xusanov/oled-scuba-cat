@@ -1,0 +1,20 @@
+# PlatformIO
+.pio/
+build.log
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# WiFi credentials — copy include/secrets.example.h -> include/secrets.h
+include/secrets.h
+
+# Debug: keep only the small previews
+debug/*
+!debug/loop_preview.gif
+!debug/frames_preview.png
+
+# OS junk
+.DS_Store
+Thumbs.db
