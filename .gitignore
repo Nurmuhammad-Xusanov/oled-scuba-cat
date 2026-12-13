@@ -13,7 +13,7 @@ include/secrets.h
 # Debug: keep only the small previews
 debug/*
 !debug/preview.gif
-!debug/frames_preview.png
+!debug/preview.png
 
 # OS junk
 .DS_Store

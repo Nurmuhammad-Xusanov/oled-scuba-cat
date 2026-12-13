@@ -4,7 +4,7 @@ ESP32-S3 Super Mini + 0.96" I2C OLED (SSD1306 128×64). Chapda scuba-mushuk
 animatsiyasi, o'ngda NTP soat. / Scuba cat animation on the left, NTP clock on
 the right.
 
-![animatsiya](debug/preview.gif)
+![OLED scuba cat clock](debug/preview.gif)
 
 ---
 
@@ -236,7 +236,7 @@ oled-scuba-cat/
 │   └── cat_frames.h      # 66 frames, 1-bit PROGMEM (24 KB)
 ├── src/main.cpp          # clock + animation + WiFi/NTP state machine
 ├── tools/gif_to_frames.py
-└── debug/                # preview (preview.gif, frames_preview.png)
+└── debug/                # preview (preview.png, preview.gif)
 ```
 
 ## Memory (build)
