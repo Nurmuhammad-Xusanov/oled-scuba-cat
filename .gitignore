@@ -10,9 +10,8 @@ __pycache__/
 # WiFi credentials — copy include/secrets.example.h -> include/secrets.h
 include/secrets.h
 
-# Debug: keep only the small previews
+# Debug: keep only the preview image
 debug/*
-!debug/preview.gif
 !debug/preview.png
 
 # OS junk
