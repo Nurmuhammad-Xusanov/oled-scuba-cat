@@ -12,7 +12,7 @@ include/secrets.h
 
 # Debug: keep only the small previews
 debug/*
-!debug/loop_preview.gif
+!debug/preview.gif
 !debug/frames_preview.png
 
 # OS junk
